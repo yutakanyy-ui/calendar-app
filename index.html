@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>タスク簡略化カレンダーアプリ</title>
+  <!-- Progressive Web App manifest -->
+  <link rel="manifest" href="manifest.json" />
+  <!-- TailwindCSS CDN for quick styling (optional) -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style.css" />
+  <!-- Google API JavaScript library (will only load in production when internet is available) -->
+
+</head>
+<body class="bg-gray-100 font-sans">
+  <div id="app" class="min-h-screen flex items-center justify-center p-4">
+    <!-- The application will mount here -->
+  </div>
+  <!-- Load main script as regular script (not module) because Chrome may block ES modules in file:// context -->
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="js/main.js?nocache=3"></script>
+</body>
+</html>
